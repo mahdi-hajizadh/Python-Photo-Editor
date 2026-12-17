@@ -2,6 +2,8 @@
 
 A lightweight, browser-based photo editor built with **Streamlit**, **Pillow**, and **NumPy**. Edits are calculated from the original uploaded image and can be downloaded at full resolution.
 
+![Python Photo Editor side-by-side selective color preview](docs/screenshots/editor-preview.png)
+
 ## Features
 
 - Upload JPEG and PNG photographs with EXIF orientation correction.
@@ -75,4 +77,4 @@ requirements-dev.txt       Test dependencies
 
 ## License
 
-MIT — see [LICENSE](LICENSE). **Before publishing, confirm that the repository owner and any other contributors have authorized MIT licensing of all included code.** No third-party sample image is bundled.
+This project is licensed under the [MIT License](LICENSE).
